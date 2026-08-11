@@ -1,4 +1,4 @@
-Sistema de Cadastro de Pessoas:
+## Sistema de Cadastro de Pessoas:
 
 Sistema de cadastro de pessoas desenvolvido em Python como projeto de estudo.
 
