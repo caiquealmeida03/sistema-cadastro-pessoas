@@ -12,7 +12,7 @@ O projeto permite cadastrar e consultar pessoas, utilizando um arquivo de texto 
 * Tratamento de erros
 * Armazenamento dos dados em arquivo `.txt`
 
-## Tecnologias
+## Tecnologia
 
 * Python
 
